@@ -1,0 +1,24 @@
+# Entornos virtuales / Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datos crudos pesados (>50 MB) — excluidos para respetar los límites de GitHub
+07-big-data-spark/data/airlines_a.csv
+07-big-data-spark/data/airlines.parquet
+
+# Salidas temporales
+*.log

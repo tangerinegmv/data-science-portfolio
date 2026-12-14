@@ -1,0 +1,17 @@
+# Entorno base del portafolio (Python 3.10+)
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+scipy
+scikit-learn
+
+# Redes neuronales (proyecto 05 y 06)
+tensorflow
+
+# Big Data (proyecto 07)
+pyspark
+
+# Notebooks
+jupyterlab
